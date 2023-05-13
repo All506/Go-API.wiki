@@ -1,7 +1,7 @@
-<h1 align="center">
+<p align="center">
 Investigación Ingeniería de Software <br>
 Golang + Cassandra
-</h1>
+</p>
 <p align="center">   
 <br> Estudiantes: <br> <br>
 <table align="center">
@@ -22,7 +22,7 @@ Profesor: <br> <br>
 MSc. Leonardo Camacho Navarro <br><br>
 </p>
 
-<h2 align="center"> 
+<p align="center"> 
 Universidad de Costa Rica, 2023
-</h2>
+</p>
 
